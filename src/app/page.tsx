@@ -107,7 +107,7 @@ export default function Home() {
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
             <a href="#contact">Contact</a>
-            <a className="resumeNav" href="/Vyom-Limbachiya-Resume.pdf" download>
+            <a className="resumeNav" href="/SE_Vyom_Limbachiya_Resume.pdf" download>
               Resume ↓
             </a>
           </div>
@@ -141,7 +141,7 @@ export default function Home() {
 
               <a
                 className="secondaryButton"
-                href="/Vyom-Limbachiya-Resume.pdf"
+                href="/SE_Vyom_Limbachiya_Resume.pdf"
                 download
               >
                 Download resume ↓
@@ -158,7 +158,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/vyom-limbachiya-582a85277/"
+                href="https://www.linkedin.com/in/vyom-limbachiya/"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -288,7 +288,7 @@ export default function Home() {
 
               <a
                 className="textLink"
-                href="https://www.linkedin.com/in/vyom-limbachiya-582a85277/"
+                href="https://www.linkedin.com/in/vyom-limbachiya/"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -457,7 +457,7 @@ export default function Home() {
 
               <div>
                 <a
-                  href="https://www.linkedin.com/in/vyom-limbachiya-582a85277/"
+                  href="https://www.linkedin.com/in/vyom-limbachiya/"
                   target="_blank"
                   rel="noreferrer"
                 >
