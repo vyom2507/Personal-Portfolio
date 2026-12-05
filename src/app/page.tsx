@@ -333,13 +333,38 @@ export default function Home() {
 
                 <ul>
                   <li>
-                   Developed and maintained backend application components using Java, Python, and Clojure, implementing software functionality and supporting scalable application workflows.
+                    Develop backend services in Java, Python, and Clojure for Fulcrum, an insider risk intelligence platform that aggregates behavioral and cyber risk data into per-person risk profiles.
                   </li>
                   <li>
-                    Built and supported Apache Flink data-processing pipelines, handling application data streams and improving reliability of data-processing workflows.
+                    Implemented encryption and decryption of sensitive data in Java and Clojure services, then cut people-details page load time from 68–90 seconds to under 2 seconds (~97%) while keeping encryption fully in place.
                   </li>
                   <li>
-                    Containerized application services using Docker, creating consistent development and deployment environments across software components.
+                    Migrated infrastructure monitoring from Netdata to Prometheus, Grafana, Node Exporter, and cAdvisor, improving visibility into host and container health.
+                  </li>
+                  <li>
+                    Build and maintain Apache Flink pipelines that process risk-indicator data at scale, troubleshooting failures and improving reliability.
+                  </li>
+                  <li>
+                    Containerize backend services with Docker, and debug and refactor Java and Clojure code to improve stability and maintainability.
+                  </li>
+                </ul>
+              </article>
+
+              <article className="experience">
+                <p className="date">MAY 2025 — NOV 2025</p>
+                <h3>Software Engineer Intern (Volunteer)</h3>
+                <h4>GoSTEM</h4>
+                <p className="location">Chicago, IL</p>
+
+                <ul>
+                  <li>
+                    Developed and enhanced GoSTEM’s educational web platform using Angular, TypeScript, HTML5, and CSS3 to support STEM education and community engagement.
+                  </li>
+                  <li>
+                    Maintained site functionality, updated educational content, and resolved front-end issues to improve accessibility and user experience.
+                  </li>
+                  <li>
+                    Collaborated with team members and volunteers on outreach initiatives supporting STEM learning for underserved students.
                   </li>
                 </ul>
               </article>
@@ -352,13 +377,13 @@ export default function Home() {
 
                 <ul>
                   <li>
-                    Prepared satellite-based oceanographic datasets using
-                    normalization, temporal aggregation, and missing-value
-                    handling.
+                    Built data-processing workflows for satellite oceanographic datasets across 13 coastal regions, including normalization, aggregation, and feature extraction.
                   </li>
                   <li>
-                    Performed geospatial analysis and feature extraction for
-                    marine environmental reporting.
+                    Improved model-ready data quality by 20% through missing-value handling, standardized transformations, and validation checks.
+                  </li>
+                  <li>
+                    Reached 96% reliability in sea-level assessment by improving preprocessing consistency and data-quality checks.
                   </li>
                 </ul>
               </article>
