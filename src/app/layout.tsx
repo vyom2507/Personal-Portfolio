@@ -1,10 +1,23 @@
 import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+
+const geist = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Vyom Limbachiya | Software Engineer",
   description:
-    "Portfolio of Vyom Limbachiya, a software engineer specializing in React, Next.js, Spring Boot, REST APIs, and cloud development.",
+    "Portfolio of Vyom Limbachiya, an Associate Software Engineer focused on backend engineering, full-stack development, and distributed systems.",
 };
 
 export default function RootLayout({
@@ -14,7 +27,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={`${geist.variable} ${geistMono.variable}`}>
+        {children}
+      </body>
     </html>
   );
 }
